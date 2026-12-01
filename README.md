@@ -1,6 +1,6 @@
-# Práctica 3 – Información institucional UTEQ con Supabase en Android
+# Práctica 4 – Información institucional UTEQ con Supabase en Android
 
-Aplicación Android nativa (Kotlin) que consulta un proyecto de **Supabase** con el SDK `supabase-kt` y muestra información de la Universidad Técnica Estatal de Quevedo (UTEQ) en tres listados con `ListView` y **adaptadores personalizados**: noticias, resúmenes semanales en YouTube y revista mensual. Las imágenes se cargan desde Internet con **Glide** y los enlaces se abren con un `Intent`.
+Aplicación Android nativa (Kotlin) que consulta un proyecto de **Supabase** con el SDK `supabase-kt` y muestra información de la Universidad Técnica Estatal de Quevedo (UTEQ) en tres listados con `ListView` y **adaptadores personalizados**: noticias, resúmenes semanales en YouTube y revista mensual. 
 
 ## ¿Qué hace?
 
