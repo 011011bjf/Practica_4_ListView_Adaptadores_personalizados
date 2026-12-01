@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">appsupabase_guia_2</string>
+
+    <string-array name="niveles">
+        <item>Primer nivel</item>
+        <item>Segundo nivel</item>
+        <item>Tercer nivel</item>
+        <item>Cuarto nivel</item>
+        <item>Quinto nivel</item>
+        <item>Sexto nivel</item>
+        <item>Séptimo nivel</item>
+        <item>Octavo nivel</item>
+    </string-array>
+</resources>

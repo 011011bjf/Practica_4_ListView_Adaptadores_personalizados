@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/uteq_fondo"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="Logo UTEQ"
+        android:scaleType="centerInside"
+        app:srcCompat="@drawable/images_logo_uteq" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:text="Información institucional UTEQ"
+        android:textColor="@color/uteq_verde_oscuro"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNoticias"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Noticias UTEQ" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVideos"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="12dp"
+        android:text="Resúmenes semanales (YouTube)" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRevistas"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="12dp"
+        android:text="Revista mensual UTEQ" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAlumnos"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="24dp"
+        android:text="Práctica: alumnos y materias" />
+</LinearLayout>
