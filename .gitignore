@@ -1,0 +1,15 @@
+*.iml
+.gradle
+/appsupabase_guia_2/local.properties
+/appsupabase_guia_2/.idea
+
+.DS_Store
+/appsupabase_guia_2/build
+/appsupabase_guia_2/captures
+.externalNativeBuild
+.cxx
+local.properties
+/.claude
+
+# .idea en la raíz del repositorio
+/.idea
